@@ -1,0 +1,318 @@
+{
+  "project": "REULEUT UI",
+  "image_size": {
+    "width": 1000,
+    "height": 992
+  },
+  "total_elements": 10,
+  "elements": [
+    {
+      "border_support": 0.937,
+      "side_min": 0.749,
+      "side_avg": 0.937,
+      "side_max_lr": 1.0,
+      "id": 2,
+      "parent_id": null,
+      "has_cross": false,
+      "bbox": {
+        "x": 13,
+        "y": 63,
+        "w": 976,
+        "h": 155
+      },
+      "aspect_ratio": 6.3,
+      "label": "Header",
+      "texts": []
+    },
+    {
+      "border_support": 0.906,
+      "side_min": 0.895,
+      "side_avg": 0.937,
+      "side_max_lr": 0.95,
+      "id": 4,
+      "parent_id": 2,
+      "has_cross": false,
+      "bbox": {
+        "x": 662,
+        "y": 86,
+        "w": 86,
+        "h": 40
+      },
+      "aspect_ratio": 2.15,
+      "label": "Button",
+      "texts": []
+    },
+    {
+      "border_support": 0.906,
+      "side_min": 0.902,
+      "side_avg": 0.929,
+      "side_max_lr": 0.927,
+      "id": 6,
+      "parent_id": 2,
+      "has_cross": false,
+      "bbox": {
+        "x": 753,
+        "y": 86,
+        "w": 44,
+        "h": 41
+      },
+      "aspect_ratio": 1.07,
+      "label": "Icon / Avatar",
+      "texts": []
+    },
+    {
+      "border_support": 0.994,
+      "side_min": 0.988,
+      "side_avg": 0.994,
+      "side_max_lr": 0.988,
+      "id": 8,
+      "parent_id": null,
+      "has_cross": true,
+      "bbox": {
+        "x": 506,
+        "y": 184,
+        "w": 276,
+        "h": 86
+      },
+      "aspect_ratio": 3.21,
+      "label": "Image / Banner",
+      "texts": []
+    },
+    {
+      "border_support": 0.982,
+      "side_min": 0.978,
+      "side_avg": 0.994,
+      "side_max_lr": 1.0,
+      "id": 9,
+      "parent_id": null,
+      "has_cross": true,
+      "bbox": {
+        "x": 796,
+        "y": 214,
+        "w": 181,
+        "h": 266
+      },
+      "aspect_ratio": 0.68,
+      "label": "Image / Banner",
+      "texts": []
+    },
+    {
+      "border_support": 0.857,
+      "side_min": 0.978,
+      "side_avg": 0.99,
+      "side_max_lr": 0.997,
+      "id": 10,
+      "parent_id": null,
+      "has_cross": false,
+      "bbox": {
+        "x": 510,
+        "y": 278,
+        "w": 272,
+        "h": 291
+      },
+      "aspect_ratio": 0.93,
+      "label": "Container / Card",
+      "texts": []
+    },
+    {
+      "border_support": 0.456,
+      "side_min": 0.552,
+      "side_avg": 0.64,
+      "side_max_lr": 0.667,
+      "id": 11,
+      "parent_id": null,
+      "has_cross": false,
+      "bbox": {
+        "x": 300,
+        "y": 309,
+        "w": 67,
+        "h": 69
+      },
+      "aspect_ratio": 0.97,
+      "label": "Icon / Avatar",
+      "texts": []
+    },
+    {
+      "border_support": 0.625,
+      "side_min": 0.422,
+      "side_avg": 0.822,
+      "side_max_lr": 0.985,
+      "id": 12,
+      "parent_id": null,
+      "has_cross": false,
+      "bbox": {
+        "x": 181,
+        "y": 500,
+        "w": 303,
+        "h": 324
+      },
+      "aspect_ratio": 0.94,
+      "label": "Container / Card",
+      "texts": []
+    },
+    {
+      "border_support": 0.816,
+      "side_min": 0.923,
+      "side_avg": 0.974,
+      "side_max_lr": 0.989,
+      "id": 13,
+      "parent_id": null,
+      "has_cross": true,
+      "bbox": {
+        "x": 503,
+        "y": 602,
+        "w": 299,
+        "h": 91
+      },
+      "aspect_ratio": 3.29,
+      "label": "Image / Banner",
+      "texts": []
+    },
+    {
+      "border_support": 0.504,
+      "side_min": 0.913,
+      "side_avg": 0.967,
+      "side_max_lr": 1.0,
+      "id": 14,
+      "parent_id": null,
+      "has_cross": false,
+      "bbox": {
+        "x": 670,
+        "y": 705,
+        "w": 131,
+        "h": 138
+      },
+      "aspect_ratio": 0.95,
+      "label": "Container / Card",
+      "texts": []
+    }
+  ],
+  "free_texts": [
+    {
+      "text": "Bonliwe-rdio-slatiou-",
+      "raw": "Bonliwe-rdio-slatiou-",
+      "x": 146,
+      "y": 36,
+      "w": 316,
+      "h": 20,
+      "conf": 0.78
+    },
+    {
+      "text": "home",
+      "raw": "howe",
+      "x": 453,
+      "y": 38,
+      "w": 77,
+      "h": 17,
+      "conf": 0.93
+    },
+    {
+      "text": "3c0x100",
+      "raw": "3c0x100",
+      "x": 591,
+      "y": 207,
+      "w": 105,
+      "h": 24,
+      "conf": 0.66
+    },
+    {
+      "text": "AD",
+      "raw": "AD",
+      "x": 613,
+      "y": 234,
+      "w": 41,
+      "h": 26,
+      "conf": 0.97
+    },
+    {
+      "text": "CART",
+      "raw": "CHAT",
+      "x": 602,
+      "y": 402,
+      "w": 72,
+      "h": 25,
+      "conf": 0.99
+    },
+    {
+      "text": "Box.",
+      "raw": "Box.",
+      "x": 617,
+      "y": 426,
+      "w": 71,
+      "h": 25,
+      "conf": 0.95
+    },
+    {
+      "text": "ovwpiocfe",
+      "raw": "ovwpiocfe",
+      "x": 292,
+      "y": 502,
+      "w": 118,
+      "h": 31,
+      "conf": 0.69
+    },
+    {
+      "text": "300x100",
+      "raw": "300x100",
+      "x": 580,
+      "y": 621,
+      "w": 142,
+      "h": 27,
+      "conf": 0.84
+    },
+    {
+      "text": "AD",
+      "raw": "AD",
+      "x": 631,
+      "y": 649,
+      "w": 40,
+      "h": 23,
+      "conf": 0.64
+    },
+    {
+      "text": "1250125",
+      "raw": "1250125",
+      "x": 537,
+      "y": 732,
+      "w": 78,
+      "h": 34,
+      "conf": 0.81
+    },
+    {
+      "text": "125x\uff082)",
+      "raw": "125x\uff082)",
+      "x": 692,
+      "y": 737,
+      "w": 75,
+      "h": 25,
+      "conf": 0.67
+    },
+    {
+      "text": "AP",
+      "raw": "AP",
+      "x": 556,
+      "y": 774,
+      "w": 32,
+      "h": 24,
+      "conf": 0.77
+    },
+    {
+      "text": "AP",
+      "raw": "AP",
+      "x": 698,
+      "y": 771,
+      "w": 30,
+      "h": 25,
+      "conf": 0.94
+    },
+    {
+      "text": "20i0",
+      "raw": "20i0",
+      "x": 181,
+      "y": 874,
+      "w": 80,
+      "h": 22,
+      "conf": 0.61
+    }
+  ]
+}

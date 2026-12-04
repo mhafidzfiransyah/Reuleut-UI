@@ -1,0 +1,242 @@
+{
+  "project": "REULEUT UI",
+  "image_size": {
+    "width": 1000,
+    "height": 1375
+  },
+  "total_elements": 11,
+  "elements": [
+    {
+      "border_support": 0.473,
+      "side_min": 0.707,
+      "side_avg": 0.893,
+      "side_max_lr": 0.962,
+      "id": 1,
+      "parent_id": null,
+      "has_cross": false,
+      "bbox": {
+        "x": 532,
+        "y": 178,
+        "w": 254,
+        "h": 184
+      },
+      "aspect_ratio": 1.38,
+      "label": "Container / Card",
+      "texts": []
+    },
+    {
+      "border_support": 0.433,
+      "side_min": 0.617,
+      "side_avg": 0.692,
+      "side_max_lr": 0.733,
+      "id": 2,
+      "parent_id": 1,
+      "has_cross": true,
+      "bbox": {
+        "x": 597,
+        "y": 203,
+        "w": 139,
+        "h": 120
+      },
+      "aspect_ratio": 1.16,
+      "label": "Image / Banner",
+      "texts": []
+    },
+    {
+      "border_support": 0.594,
+      "side_min": 0.374,
+      "side_avg": 0.774,
+      "side_max_lr": 0.875,
+      "id": 3,
+      "parent_id": null,
+      "has_cross": false,
+      "bbox": {
+        "x": 715,
+        "y": 390,
+        "w": 203,
+        "h": 56
+      },
+      "aspect_ratio": 3.62,
+      "label": "Button",
+      "texts": [
+        "CLICK"
+      ]
+    },
+    {
+      "border_support": 0.247,
+      "side_min": 0.152,
+      "side_avg": 0.462,
+      "side_max_lr": 0.788,
+      "id": 5,
+      "parent_id": null,
+      "has_cross": false,
+      "bbox": {
+        "x": 42,
+        "y": 508,
+        "w": 366,
+        "h": 33
+      },
+      "aspect_ratio": 11.09,
+      "label": "Input Field",
+      "texts": [
+        "Enter"
+      ]
+    },
+    {
+      "border_support": 0.798,
+      "side_min": 0.86,
+      "side_avg": 0.932,
+      "side_max_lr": 0.9,
+      "id": 6,
+      "parent_id": null,
+      "has_cross": false,
+      "bbox": {
+        "x": 95,
+        "y": 644,
+        "w": 254,
+        "h": 50
+      },
+      "aspect_ratio": 5.08,
+      "label": "Input Field",
+      "texts": [
+        "SEARCH"
+      ]
+    },
+    {
+      "border_support": 0.443,
+      "side_min": 0.565,
+      "side_avg": 0.654,
+      "side_max_lr": 0.58,
+      "id": 7,
+      "parent_id": null,
+      "has_cross": false,
+      "bbox": {
+        "x": 618,
+        "y": 695,
+        "w": 220,
+        "h": 69
+      },
+      "aspect_ratio": 3.19,
+      "label": "Input Field",
+      "texts": [
+        "3332"
+      ]
+    },
+    {
+      "border_support": 0.586,
+      "side_min": 0.604,
+      "side_avg": 0.836,
+      "side_max_lr": 0.905,
+      "id": 8,
+      "parent_id": null,
+      "has_cross": false,
+      "bbox": {
+        "x": 409,
+        "y": 696,
+        "w": 144,
+        "h": 63
+      },
+      "aspect_ratio": 2.29,
+      "label": "Button",
+      "texts": [
+        "PLAY"
+      ]
+    },
+    {
+      "border_support": 0.485,
+      "side_min": 0.576,
+      "side_avg": 0.68,
+      "side_max_lr": 0.606,
+      "id": 10,
+      "parent_id": null,
+      "has_cross": false,
+      "bbox": {
+        "x": 613,
+        "y": 782,
+        "w": 227,
+        "h": 66
+      },
+      "aspect_ratio": 3.44,
+      "label": "Input Field",
+      "texts": [
+        "32"
+      ]
+    },
+    {
+      "border_support": 0.638,
+      "side_min": 0.914,
+      "side_avg": 0.966,
+      "side_max_lr": 0.993,
+      "id": 12,
+      "parent_id": null,
+      "has_cross": true,
+      "bbox": {
+        "x": 117,
+        "y": 876,
+        "w": 192,
+        "h": 151
+      },
+      "aspect_ratio": 1.27,
+      "label": "Image / Banner",
+      "texts": []
+    },
+    {
+      "border_support": 0.566,
+      "side_min": 0.683,
+      "side_avg": 0.768,
+      "side_max_lr": 0.717,
+      "id": 13,
+      "parent_id": null,
+      "has_cross": false,
+      "bbox": {
+        "x": 637,
+        "y": 941,
+        "w": 213,
+        "h": 60
+      },
+      "aspect_ratio": 3.55,
+      "label": "Button",
+      "texts": []
+    },
+    {
+      "border_support": 0.513,
+      "side_min": 0.435,
+      "side_avg": 0.804,
+      "side_max_lr": 0.986,
+      "id": 14,
+      "parent_id": null,
+      "has_cross": false,
+      "bbox": {
+        "x": 94,
+        "y": 1055,
+        "w": 269,
+        "h": 73
+      },
+      "aspect_ratio": 3.68,
+      "label": "Input Field",
+      "texts": [
+        "ENTER"
+      ]
+    }
+  ],
+  "free_texts": [
+    {
+      "text": "WEL HOME",
+      "raw": "WEL COME",
+      "x": 94,
+      "y": 263,
+      "w": 258,
+      "h": 44,
+      "conf": 0.91
+    },
+    {
+      "text": "Enter your name",
+      "raw": "Enter your name",
+      "x": 63,
+      "y": 384,
+      "w": 284,
+      "h": 44,
+      "conf": 0.91
+    }
+  ]
+}

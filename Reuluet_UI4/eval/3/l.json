@@ -1,0 +1,158 @@
+{
+  "project": "REULEUT UI",
+  "image_size": {
+    "width": 1000,
+    "height": 1375
+  },
+  "total_elements": 7,
+  "elements": [
+    {
+      "border_support": 0.773,
+      "side_min": 0.878,
+      "side_avg": 0.927,
+      "side_max_lr": 0.898,
+      "id": 2,
+      "parent_id": null,
+      "has_cross": false,
+      "bbox": {
+        "x": 79,
+        "y": 757,
+        "w": 190,
+        "h": 49
+      },
+      "aspect_ratio": 3.88,
+      "label": "Button",
+      "texts": [
+        "Thumbnall"
+      ]
+    },
+    {
+      "border_support": 0.943,
+      "side_min": 0.894,
+      "side_avg": 0.958,
+      "side_max_lr": 0.979,
+      "id": 5,
+      "parent_id": null,
+      "has_cross": false,
+      "bbox": {
+        "x": 79,
+        "y": 910,
+        "w": 66,
+        "h": 47
+      },
+      "aspect_ratio": 1.4,
+      "label": "Button",
+      "texts": []
+    },
+    {
+      "border_support": 0.978,
+      "side_min": 0.97,
+      "side_avg": 0.982,
+      "side_max_lr": 0.979,
+      "id": 6,
+      "parent_id": null,
+      "has_cross": false,
+      "bbox": {
+        "x": 423,
+        "y": 910,
+        "w": 66,
+        "h": 47
+      },
+      "aspect_ratio": 1.4,
+      "label": "Button",
+      "texts": []
+    },
+    {
+      "border_support": 0.561,
+      "side_min": 0.908,
+      "side_avg": 0.941,
+      "side_max_lr": 0.923,
+      "id": 7,
+      "parent_id": null,
+      "has_cross": true,
+      "bbox": {
+        "x": 406,
+        "y": 980,
+        "w": 90,
+        "h": 65
+      },
+      "aspect_ratio": 1.38,
+      "label": "Image / Banner",
+      "texts": []
+    },
+    {
+      "border_support": 0.956,
+      "side_min": 0.933,
+      "side_avg": 0.972,
+      "side_max_lr": 1.0,
+      "id": 8,
+      "parent_id": null,
+      "has_cross": false,
+      "bbox": {
+        "x": 73,
+        "y": 989,
+        "w": 75,
+        "h": 46
+      },
+      "aspect_ratio": 1.63,
+      "label": "Button",
+      "texts": []
+    },
+    {
+      "border_support": 0.832,
+      "side_min": 0.952,
+      "side_avg": 0.967,
+      "side_max_lr": 0.952,
+      "id": 9,
+      "parent_id": null,
+      "has_cross": true,
+      "bbox": {
+        "x": 407,
+        "y": 1059,
+        "w": 84,
+        "h": 63
+      },
+      "aspect_ratio": 1.33,
+      "label": "Image / Banner",
+      "texts": []
+    },
+    {
+      "border_support": 0.886,
+      "side_min": 0.894,
+      "side_avg": 0.934,
+      "side_max_lr": 0.957,
+      "id": 10,
+      "parent_id": null,
+      "has_cross": false,
+      "bbox": {
+        "x": 77,
+        "y": 1067,
+        "w": 79,
+        "h": 47
+      },
+      "aspect_ratio": 1.68,
+      "label": "Button",
+      "texts": []
+    }
+  ],
+  "free_texts": [
+    {
+      "text": "Alarmy",
+      "raw": "Alarmy",
+      "x": 77,
+      "y": 685,
+      "w": 130,
+      "h": 54,
+      "conf": 0.96
+    },
+    {
+      "text": "Success ful !",
+      "raw": "Success ful !",
+      "x": 295,
+      "y": 1145,
+      "w": 289,
+      "h": 78,
+      "conf": 0.97
+    }
+  ]
+}

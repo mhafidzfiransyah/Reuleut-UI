@@ -1,0 +1,242 @@
+{
+  "project": "REULEUT UI",
+  "image_size": {
+    "width": 1000,
+    "height": 669
+  },
+  "total_elements": 8,
+  "elements": [
+    {
+      "border_support": 0.996,
+      "side_min": 0.994,
+      "side_avg": 0.997,
+      "side_max_lr": 0.994,
+      "id": 1,
+      "parent_id": null,
+      "has_cross": true,
+      "bbox": {
+        "x": 8,
+        "y": 4,
+        "w": 987,
+        "h": 359
+      },
+      "aspect_ratio": 2.75,
+      "label": "Image / Banner",
+      "texts": []
+    },
+    {
+      "border_support": 1.0,
+      "side_min": 1.0,
+      "side_avg": 1.0,
+      "side_max_lr": 1.0,
+      "id": 2,
+      "parent_id": 1,
+      "has_cross": false,
+      "bbox": {
+        "x": 10,
+        "y": 7,
+        "w": 982,
+        "h": 51
+      },
+      "aspect_ratio": 19.25,
+      "label": "Header",
+      "texts": [
+        "Logo",
+        "Hort",
+        "eout",
+        "Contact"
+      ]
+    },
+    {
+      "border_support": 1.0,
+      "side_min": 1.0,
+      "side_avg": 1.0,
+      "side_max_lr": 1.0,
+      "id": 3,
+      "parent_id": 2,
+      "has_cross": false,
+      "bbox": {
+        "x": 648,
+        "y": 14,
+        "w": 82,
+        "h": 25
+      },
+      "aspect_ratio": 3.28,
+      "label": "Button",
+      "texts": []
+    },
+    {
+      "border_support": 1.0,
+      "side_min": 1.0,
+      "side_avg": 1.0,
+      "side_max_lr": 1.0,
+      "id": 4,
+      "parent_id": 2,
+      "has_cross": false,
+      "bbox": {
+        "x": 746,
+        "y": 14,
+        "w": 83,
+        "h": 25
+      },
+      "aspect_ratio": 3.32,
+      "label": "Button",
+      "texts": []
+    },
+    {
+      "border_support": 1.0,
+      "side_min": 1.0,
+      "side_avg": 1.0,
+      "side_max_lr": 1.0,
+      "id": 6,
+      "parent_id": 5,
+      "has_cross": false,
+      "bbox": {
+        "x": 168,
+        "y": 260,
+        "w": 82,
+        "h": 23
+      },
+      "aspect_ratio": 3.57,
+      "label": "Button",
+      "texts": []
+    },
+    {
+      "border_support": 0.995,
+      "side_min": 0.99,
+      "side_avg": 0.995,
+      "side_max_lr": 0.994,
+      "id": 8,
+      "parent_id": 7,
+      "has_cross": true,
+      "bbox": {
+        "x": 172,
+        "y": 438,
+        "w": 201,
+        "h": 166
+      },
+      "aspect_ratio": 1.21,
+      "label": "Image / Banner",
+      "texts": []
+    },
+    {
+      "border_support": 0.995,
+      "side_min": 0.99,
+      "side_avg": 0.995,
+      "side_max_lr": 1.0,
+      "id": 9,
+      "parent_id": 7,
+      "has_cross": true,
+      "bbox": {
+        "x": 398,
+        "y": 438,
+        "w": 201,
+        "h": 166
+      },
+      "aspect_ratio": 1.21,
+      "label": "Image / Banner",
+      "texts": []
+    },
+    {
+      "border_support": 0.995,
+      "side_min": 0.99,
+      "side_avg": 0.995,
+      "side_max_lr": 1.0,
+      "id": 10,
+      "parent_id": 7,
+      "has_cross": true,
+      "bbox": {
+        "x": 624,
+        "y": 438,
+        "w": 201,
+        "h": 166
+      },
+      "aspect_ratio": 1.21,
+      "label": "Image / Banner",
+      "texts": []
+    }
+  ],
+  "free_texts": [
+    {
+      "text": "Product",
+      "raw": "Product",
+      "x": 163,
+      "y": 172,
+      "w": 135,
+      "h": 39,
+      "conf": 0.99
+    },
+    {
+      "text": "Description",
+      "raw": "Descripfion",
+      "x": 164,
+      "y": 216,
+      "w": 71,
+      "h": 22,
+      "conf": 0.91
+    },
+    {
+      "text": "This title",
+      "raw": "This isatitle",
+      "x": 403,
+      "y": 385,
+      "w": 141,
+      "h": 31,
+      "conf": 0.97
+    },
+    {
+      "text": "Section title",
+      "raw": "Section titie",
+      "x": 170,
+      "y": 618,
+      "w": 74,
+      "h": 18,
+      "conf": 0.91
+    },
+    {
+      "text": "Section title",
+      "raw": "Section title",
+      "x": 395,
+      "y": 618,
+      "w": 74,
+      "h": 18,
+      "conf": 0.86
+    },
+    {
+      "text": "Section tifie",
+      "raw": "Seetion tifie",
+      "x": 621,
+      "y": 618,
+      "w": 74,
+      "h": 18,
+      "conf": 0.93
+    },
+    {
+      "text": "This is a description",
+      "raw": "This is a descripfion",
+      "x": 172,
+      "y": 639,
+      "w": 86,
+      "h": 15,
+      "conf": 0.89
+    },
+    {
+      "text": "This is a description",
+      "raw": "This is a descripfion",
+      "x": 396,
+      "y": 636,
+      "w": 89,
+      "h": 20,
+      "conf": 0.89
+    },
+    {
+      "text": "This s a description",
+      "raw": "This s a descripfon",
+      "x": 623,
+      "y": 639,
+      "w": 87,
+      "h": 15,
+      "conf": 0.94
+    }
+  ]
+}

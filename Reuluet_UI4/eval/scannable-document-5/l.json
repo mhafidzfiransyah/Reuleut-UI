@@ -1,0 +1,282 @@
+{
+  "project": "REULEUT UI",
+  "image_size": {
+    "width": 1000,
+    "height": 1413
+  },
+  "total_elements": 13,
+  "elements": [
+    {
+      "border_support": 1.0,
+      "side_min": 1.0,
+      "side_avg": 1.0,
+      "side_max_lr": 1.0,
+      "id": 1,
+      "parent_id": null,
+      "has_cross": false,
+      "bbox": {
+        "x": 555,
+        "y": 176,
+        "w": 114,
+        "h": 46
+      },
+      "aspect_ratio": 2.48,
+      "label": "Button",
+      "texts": []
+    },
+    {
+      "border_support": 0.979,
+      "side_min": 0.917,
+      "side_avg": 0.979,
+      "side_max_lr": 1.0,
+      "id": 2,
+      "parent_id": null,
+      "has_cross": false,
+      "bbox": {
+        "x": 399,
+        "y": 177,
+        "w": 117,
+        "h": 48
+      },
+      "aspect_ratio": 2.44,
+      "label": "Button",
+      "texts": []
+    },
+    {
+      "border_support": 0.923,
+      "side_min": 0.918,
+      "side_avg": 0.979,
+      "side_max_lr": 1.0,
+      "id": 3,
+      "parent_id": null,
+      "has_cross": false,
+      "bbox": {
+        "x": 725,
+        "y": 177,
+        "w": 146,
+        "h": 49
+      },
+      "aspect_ratio": 2.98,
+      "label": "Button",
+      "texts": []
+    },
+    {
+      "border_support": 0.333,
+      "side_min": 0.032,
+      "side_avg": 0.604,
+      "side_max_lr": 1.0,
+      "id": 4,
+      "parent_id": null,
+      "has_cross": true,
+      "bbox": {
+        "x": 501,
+        "y": 358,
+        "w": 351,
+        "h": 248
+      },
+      "aspect_ratio": 1.42,
+      "label": "Image / Banner",
+      "texts": []
+    },
+    {
+      "border_support": 0.533,
+      "side_min": 0.107,
+      "side_avg": 0.616,
+      "side_max_lr": 0.964,
+      "id": 5,
+      "parent_id": null,
+      "has_cross": false,
+      "bbox": {
+        "x": 137,
+        "y": 373,
+        "w": 267,
+        "h": 56
+      },
+      "aspect_ratio": 4.77,
+      "label": "Input Field",
+      "texts": []
+    },
+    {
+      "border_support": 0.481,
+      "side_min": 0.351,
+      "side_avg": 0.617,
+      "side_max_lr": 0.806,
+      "id": 6,
+      "parent_id": null,
+      "has_cross": false,
+      "bbox": {
+        "x": 142,
+        "y": 474,
+        "w": 282,
+        "h": 67
+      },
+      "aspect_ratio": 4.21,
+      "label": "Input Field",
+      "texts": []
+    },
+    {
+      "border_support": 0.528,
+      "side_min": 0.317,
+      "side_avg": 0.596,
+      "side_max_lr": 0.806,
+      "id": 8,
+      "parent_id": null,
+      "has_cross": false,
+      "bbox": {
+        "x": 144,
+        "y": 579,
+        "w": 281,
+        "h": 62
+      },
+      "aspect_ratio": 4.53,
+      "label": "Input Field",
+      "texts": []
+    },
+    {
+      "border_support": 0.46,
+      "side_min": 0.369,
+      "side_avg": 0.659,
+      "side_max_lr": 0.867,
+      "id": 10,
+      "parent_id": null,
+      "has_cross": false,
+      "bbox": {
+        "x": 152,
+        "y": 693,
+        "w": 274,
+        "h": 60
+      },
+      "aspect_ratio": 4.57,
+      "label": "Input Field",
+      "texts": []
+    },
+    {
+      "border_support": 0.402,
+      "side_min": 0.467,
+      "side_avg": 0.636,
+      "side_max_lr": 0.794,
+      "id": 12,
+      "parent_id": null,
+      "has_cross": false,
+      "bbox": {
+        "x": 145,
+        "y": 783,
+        "w": 272,
+        "h": 63
+      },
+      "aspect_ratio": 4.32,
+      "label": "Input Field",
+      "texts": []
+    },
+    {
+      "border_support": 0.277,
+      "side_min": 0.325,
+      "side_avg": 0.455,
+      "side_max_lr": 0.632,
+      "id": 14,
+      "parent_id": 13,
+      "has_cross": false,
+      "bbox": {
+        "x": 122,
+        "y": 1134,
+        "w": 308,
+        "h": 57
+      },
+      "aspect_ratio": 5.4,
+      "label": "Input Field",
+      "texts": []
+    },
+    {
+      "border_support": 0.503,
+      "side_min": 0.637,
+      "side_avg": 0.679,
+      "side_max_lr": 0.706,
+      "id": 15,
+      "parent_id": null,
+      "has_cross": false,
+      "bbox": {
+        "x": 367,
+        "y": 1191,
+        "w": 80,
+        "h": 51
+      },
+      "aspect_ratio": 1.57,
+      "label": "Icon / Avatar",
+      "texts": []
+    },
+    {
+      "border_support": 0.882,
+      "side_min": 0.829,
+      "side_avg": 0.91,
+      "side_max_lr": 0.958,
+      "id": 16,
+      "parent_id": null,
+      "has_cross": false,
+      "bbox": {
+        "x": 267,
+        "y": 1203,
+        "w": 41,
+        "h": 48
+      },
+      "aspect_ratio": 0.85,
+      "label": "Icon / Avatar",
+      "texts": []
+    },
+    {
+      "border_support": 0.582,
+      "side_min": 0.6,
+      "side_avg": 0.734,
+      "side_max_lr": 0.709,
+      "id": 18,
+      "parent_id": null,
+      "has_cross": false,
+      "bbox": {
+        "x": 157,
+        "y": 1210,
+        "w": 59,
+        "h": 55
+      },
+      "aspect_ratio": 1.07,
+      "label": "Icon / Avatar",
+      "texts": []
+    }
+  ],
+  "free_texts": [
+    {
+      "text": "HOME",
+      "raw": "HOME",
+      "x": 127,
+      "y": 157,
+      "w": 133,
+      "h": 57,
+      "conf": 0.89
+    },
+    {
+      "text": "SITE T",
+      "raw": "STEP T",
+      "x": 535,
+      "y": 269,
+      "w": 249,
+      "h": 69,
+      "conf": 0.72
+    },
+    {
+      "text": "POSSTBLE",
+      "raw": "POSSTBLE",
+      "x": 499,
+      "y": 731,
+      "w": 224,
+      "h": 44,
+      "conf": 0.89
+    },
+    {
+      "text": "Co Awe7",
+      "raw": "Co Awe7",
+      "x": 652,
+      "y": 1081,
+      "w": 191,
+      "h": 36,
+      "conf": 0.64
+    }
+  ]
+}

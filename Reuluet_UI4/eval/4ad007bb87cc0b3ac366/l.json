@@ -1,0 +1,241 @@
+{
+  "project": "REULEUT UI",
+  "image_size": {
+    "width": 1000,
+    "height": 1142
+  },
+  "total_elements": 10,
+  "elements": [
+    {
+      "border_support": 0.643,
+      "side_min": 0.645,
+      "side_avg": 0.712,
+      "side_max_lr": 0.806,
+      "id": 1,
+      "parent_id": null,
+      "has_cross": false,
+      "bbox": {
+        "x": 141,
+        "y": 113,
+        "w": 830,
+        "h": 62
+      },
+      "aspect_ratio": 13.39,
+      "label": "Header",
+      "texts": [
+        "960"
+      ]
+    },
+    {
+      "border_support": 1.0,
+      "side_min": 1.0,
+      "side_avg": 1.0,
+      "side_max_lr": 1.0,
+      "id": 3,
+      "parent_id": 4,
+      "has_cross": false,
+      "bbox": {
+        "x": 794,
+        "y": 150,
+        "w": 161,
+        "h": 23
+      },
+      "aspect_ratio": 7.0,
+      "label": "Input Field",
+      "texts": []
+    },
+    {
+      "border_support": 0.22,
+      "side_min": 0.406,
+      "side_avg": 0.593,
+      "side_max_lr": 0.707,
+      "id": 6,
+      "parent_id": 5,
+      "has_cross": true,
+      "bbox": {
+        "x": 142,
+        "y": 249,
+        "w": 465,
+        "h": 232
+      },
+      "aspect_ratio": 2.0,
+      "label": "Image / Banner",
+      "texts": []
+    },
+    {
+      "border_support": 0.273,
+      "side_min": 0.626,
+      "side_avg": 0.81,
+      "side_max_lr": 0.949,
+      "id": 7,
+      "parent_id": 5,
+      "has_cross": false,
+      "bbox": {
+        "x": 636,
+        "y": 266,
+        "w": 276,
+        "h": 257
+      },
+      "aspect_ratio": 1.07,
+      "label": "Container / Card",
+      "texts": []
+    },
+    {
+      "border_support": 0.479,
+      "side_min": 0.629,
+      "side_avg": 0.756,
+      "side_max_lr": 0.838,
+      "id": 8,
+      "parent_id": 5,
+      "has_cross": false,
+      "bbox": {
+        "x": 389,
+        "y": 488,
+        "w": 197,
+        "h": 68
+      },
+      "aspect_ratio": 2.9,
+      "label": "Button",
+      "texts": [
+        "LINKTOSITE"
+      ]
+    },
+    {
+      "border_support": 0.248,
+      "side_min": 0.479,
+      "side_avg": 0.731,
+      "side_max_lr": 0.946,
+      "id": 9,
+      "parent_id": 5,
+      "has_cross": false,
+      "bbox": {
+        "x": 617,
+        "y": 530,
+        "w": 282,
+        "h": 280
+      },
+      "aspect_ratio": 1.01,
+      "label": "Container / Card",
+      "texts": []
+    },
+    {
+      "border_support": 0.235,
+      "side_min": 0.489,
+      "side_avg": 0.705,
+      "side_max_lr": 0.891,
+      "id": 16,
+      "parent_id": 5,
+      "has_cross": true,
+      "bbox": {
+        "x": 72,
+        "y": 813,
+        "w": 180,
+        "h": 137
+      },
+      "aspect_ratio": 1.31,
+      "label": "Image / Banner",
+      "texts": []
+    },
+    {
+      "border_support": 0.386,
+      "side_min": 0.254,
+      "side_avg": 0.643,
+      "side_max_lr": 0.881,
+      "id": 17,
+      "parent_id": 5,
+      "has_cross": true,
+      "bbox": {
+        "x": 268,
+        "y": 840,
+        "w": 155,
+        "h": 126
+      },
+      "aspect_ratio": 1.23,
+      "label": "Image / Banner",
+      "texts": []
+    },
+    {
+      "border_support": 0.192,
+      "side_min": 0.569,
+      "side_avg": 0.682,
+      "side_max_lr": 0.873,
+      "id": 18,
+      "parent_id": 5,
+      "has_cross": true,
+      "bbox": {
+        "x": 454,
+        "y": 852,
+        "w": 197,
+        "h": 142
+      },
+      "aspect_ratio": 1.39,
+      "label": "Image / Banner",
+      "texts": []
+    },
+    {
+      "border_support": 0.349,
+      "side_min": 0.609,
+      "side_avg": 0.788,
+      "side_max_lr": 0.89,
+      "id": 19,
+      "parent_id": 5,
+      "has_cross": true,
+      "bbox": {
+        "x": 657,
+        "y": 873,
+        "w": 197,
+        "h": 145
+      },
+      "aspect_ratio": 1.36,
+      "label": "Image / Banner",
+      "texts": []
+    }
+  ],
+  "free_texts": [
+    {
+      "text": "TITLE",
+      "raw": "TITLE",
+      "x": 149,
+      "y": 21,
+      "w": 31,
+      "h": 15,
+      "conf": 0.93
+    },
+    {
+      "text": "LearnStEM",
+      "raw": "LearnStEM",
+      "x": 182,
+      "y": 394,
+      "w": 210,
+      "h": 36,
+      "conf": 0.85
+    },
+    {
+      "text": "By",
+      "raw": "By",
+      "x": 194,
+      "y": 500,
+      "w": 27,
+      "h": 18,
+      "conf": 0.94
+    },
+    {
+      "text": "NOTES",
+      "raw": "NOTES",
+      "x": 2,
+      "y": 1010,
+      "w": 79,
+      "h": 37,
+      "conf": 0.99
+    },
+    {
+      "text": "Grid stze:32x32px",
+      "raw": "Grid stze:32x32px",
+      "x": 798,
+      "y": 1107,
+      "w": 140,
+      "h": 34,
+      "conf": 0.94
+    }
+  ]
+}

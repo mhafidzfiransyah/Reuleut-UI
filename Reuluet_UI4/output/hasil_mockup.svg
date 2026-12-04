@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 992" width="1000" height="992" font-family="Arial, sans-serif">
+  <defs>
+    <linearGradient id="heroGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#4338ca"/><stop offset="100%" stop-color="#0284c7"/></linearGradient>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#e0e7ff"/><stop offset="100%" stop-color="#cffafe"/></linearGradient>
+  </defs>
+  <rect width="1000" height="992" fill="#ffffff"/>
+  <rect x="510" y="278" width="272" height="291" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="181" y="500" width="303" height="324" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="670" y="705" width="131" height="138" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="506" y="184" width="276" height="86" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="506" y="184" width="276" height="61" rx="12" fill="url(#cardGrad)"/>
+  <rect x="796" y="214" width="181" height="266" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="796" y="214" width="181" height="191" rx="12" fill="url(#cardGrad)"/>
+  <rect x="503" y="602" width="299" height="91" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="503" y="602" width="299" height="65" rx="12" fill="url(#cardGrad)"/>
+  <text x="515" y="679" font-size="12" font-weight="bold" fill="#0f172a">1250125</text>
+  <rect x="13" y="63" width="976" height="155" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="41" y="145" font-size="16" font-weight="bold" fill="#0f172a">REULEUT</text>
+  <circle cx="775" cy="106" r="20" fill="#e0e7ff"/>
+  <circle cx="333" cy="343" r="33" fill="#e0e7ff"/>
+  <rect x="662" y="86" width="86" height="40" rx="8" fill="#0f172a"/>
+  <text x="705" y="110" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">Button</text>
+  <text x="146" y="56" font-size="18" font-weight="bold" fill="#0f172a">Bonliwe-rdio-slatiou-</text>
+  <text x="453" y="55" font-size="15" font-weight="bold" fill="#0f172a">home</text>
+  <text x="591" y="231" font-size="21" font-weight="bold" fill="#0f172a">3c0x100</text>
+  <text x="613" y="260" font-size="23" font-weight="bold" fill="#0f172a">AD</text>
+  <text x="602" y="427" font-size="22" font-weight="bold" fill="#0f172a">CART</text>
+  <text x="617" y="451" font-size="22" font-weight="bold" fill="#0f172a">Box.</text>
+  <text x="292" y="533" font-size="27" font-weight="bold" fill="#0f172a">ovwpiocfe</text>
+  <text x="580" y="648" font-size="24" font-weight="bold" fill="#0f172a">300x100</text>
+  <text x="631" y="672" font-size="20" font-weight="bold" fill="#0f172a">AD</text>
+  <text x="181" y="896" font-size="19" font-weight="bold" fill="#0f172a">20i0</text>
+</svg>

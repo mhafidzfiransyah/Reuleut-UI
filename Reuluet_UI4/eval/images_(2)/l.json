@@ -1,0 +1,306 @@
+{
+  "project": "REULEUT UI",
+  "image_size": {
+    "width": 1000,
+    "height": 1045
+  },
+  "total_elements": 10,
+  "elements": [
+    {
+      "border_support": 0.999,
+      "side_min": 0.999,
+      "side_avg": 1.0,
+      "side_max_lr": 1.0,
+      "id": 1,
+      "parent_id": null,
+      "has_cross": false,
+      "bbox": {
+        "x": 60,
+        "y": 69,
+        "w": 902,
+        "h": 941
+      },
+      "aspect_ratio": 0.96,
+      "label": "Container / Card",
+      "texts": []
+    },
+    {
+      "border_support": 0.9,
+      "side_min": 0.657,
+      "side_avg": 0.914,
+      "side_max_lr": 1.0,
+      "id": 2,
+      "parent_id": 1,
+      "has_cross": false,
+      "bbox": {
+        "x": 64,
+        "y": 72,
+        "w": 788,
+        "h": 35
+      },
+      "aspect_ratio": 22.51,
+      "label": "Header",
+      "texts": [
+        "000",
+        "Ste Tife",
+        "Myaecut"
+      ]
+    },
+    {
+      "border_support": 1.0,
+      "side_min": 1.0,
+      "side_avg": 1.0,
+      "side_max_lr": 1.0,
+      "id": 3,
+      "parent_id": 1,
+      "has_cross": false,
+      "bbox": {
+        "x": 813,
+        "y": 80,
+        "w": 137,
+        "h": 20
+      },
+      "aspect_ratio": 6.85,
+      "label": "Input Field",
+      "texts": [
+        "Q Enier search"
+      ]
+    },
+    {
+      "border_support": 0.995,
+      "side_min": 0.992,
+      "side_avg": 0.995,
+      "side_max_lr": 0.992,
+      "id": 4,
+      "parent_id": 1,
+      "has_cross": true,
+      "bbox": {
+        "x": 83,
+        "y": 169,
+        "w": 850,
+        "h": 239
+      },
+      "aspect_ratio": 3.56,
+      "label": "Image / Banner",
+      "texts": []
+    },
+    {
+      "border_support": 0.987,
+      "side_min": 0.979,
+      "side_avg": 0.988,
+      "side_max_lr": 1.0,
+      "id": 5,
+      "parent_id": 1,
+      "has_cross": true,
+      "bbox": {
+        "x": 769,
+        "y": 501,
+        "w": 142,
+        "h": 189
+      },
+      "aspect_ratio": 0.75,
+      "label": "Image / Banner",
+      "texts": []
+    },
+    {
+      "border_support": 0.989,
+      "side_min": 0.989,
+      "side_avg": 0.994,
+      "side_max_lr": 1.0,
+      "id": 6,
+      "parent_id": 1,
+      "has_cross": true,
+      "bbox": {
+        "x": 434,
+        "y": 503,
+        "w": 141,
+        "h": 189
+      },
+      "aspect_ratio": 0.75,
+      "label": "Image / Banner",
+      "texts": []
+    },
+    {
+      "border_support": 0.997,
+      "side_min": 1.0,
+      "side_avg": 1.0,
+      "side_max_lr": 1.0,
+      "id": 7,
+      "parent_id": 1,
+      "has_cross": true,
+      "bbox": {
+        "x": 603,
+        "y": 504,
+        "w": 140,
+        "h": 188
+      },
+      "aspect_ratio": 0.74,
+      "label": "Image / Banner",
+      "texts": []
+    },
+    {
+      "border_support": 0.996,
+      "side_min": 0.989,
+      "side_avg": 0.997,
+      "side_max_lr": 1.0,
+      "id": 8,
+      "parent_id": 1,
+      "has_cross": true,
+      "bbox": {
+        "x": 99,
+        "y": 506,
+        "w": 140,
+        "h": 189
+      },
+      "aspect_ratio": 0.74,
+      "label": "Image / Banner",
+      "texts": []
+    },
+    {
+      "border_support": 0.994,
+      "side_min": 0.993,
+      "side_avg": 0.995,
+      "side_max_lr": 1.0,
+      "id": 9,
+      "parent_id": 1,
+      "has_cross": true,
+      "bbox": {
+        "x": 266,
+        "y": 506,
+        "w": 141,
+        "h": 188
+      },
+      "aspect_ratio": 0.75,
+      "label": "Image / Banner",
+      "texts": []
+    },
+    {
+      "border_support": 0.993,
+      "side_min": 0.991,
+      "side_avg": 0.995,
+      "side_max_lr": 1.0,
+      "id": 10,
+      "parent_id": 1,
+      "has_cross": true,
+      "bbox": {
+        "x": 749,
+        "y": 863,
+        "w": 175,
+        "h": 109
+      },
+      "aspect_ratio": 1.61,
+      "label": "Image / Banner",
+      "texts": []
+    }
+  ],
+  "free_texts": [
+    {
+      "text": "Dafaattrowser",
+      "raw": "Dafaattrowser",
+      "x": 445,
+      "y": 19,
+      "w": 133,
+      "h": 26,
+      "conf": 0.64
+    },
+    {
+      "text": "A Big title",
+      "raw": "A Big tile",
+      "x": 84,
+      "y": 121,
+      "w": 117,
+      "h": 37,
+      "conf": 0.79
+    },
+    {
+      "text": "imnige fifie",
+      "raw": "imnige fifie",
+      "x": 434,
+      "y": 694,
+      "w": 81,
+      "h": 29,
+      "conf": 0.69
+    },
+    {
+      "text": "inige title",
+      "raw": "inige tifle",
+      "x": 599,
+      "y": 695,
+      "w": 82,
+      "h": 27,
+      "conf": 0.67
+    },
+    {
+      "text": "Hem category",
+      "raw": "Hem category",
+      "x": 100,
+      "y": 723,
+      "w": 113,
+      "h": 29,
+      "conf": 0.84
+    },
+    {
+      "text": "fmm category",
+      "raw": "fmm calegor'y",
+      "x": 261,
+      "y": 724,
+      "w": 111,
+      "h": 27,
+      "conf": 0.62
+    },
+    {
+      "text": "Hem category",
+      "raw": "Hem category",
+      "x": 435,
+      "y": 723,
+      "w": 113,
+      "h": 29,
+      "conf": 0.81
+    },
+    {
+      "text": "Hem category",
+      "raw": "Hem category",
+      "x": 599,
+      "y": 723,
+      "w": 113,
+      "h": 29,
+      "conf": 0.78
+    },
+    {
+      "text": "Gask. hks",
+      "raw": "Gask. hks",
+      "x": 101,
+      "y": 828,
+      "w": 84,
+      "h": 20,
+      "conf": 0.6
+    },
+    {
+      "text": "Home",
+      "raw": "Hore",
+      "x": 101,
+      "y": 863,
+      "w": 44,
+      "h": 24,
+      "conf": 0.76
+    },
+    {
+      "text": "Event",
+      "raw": "Evert",
+      "x": 102,
+      "y": 894,
+      "w": 42,
+      "h": 21,
+      "conf": 0.74
+    },
+    {
+      "text": "Cart!",
+      "raw": "Cartas!",
+      "x": 104,
+      "y": 949,
+      "w": 57,
+      "h": 21,
+      "conf": 0.66
+    }
+  ]
+}

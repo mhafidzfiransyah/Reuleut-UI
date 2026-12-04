@@ -1,0 +1,75 @@
+{
+  "project": "REULEUT UI",
+  "image_size": {
+    "width": 1000,
+    "height": 1375
+  },
+  "total_elements": 3,
+  "elements": [
+    {
+      "border_support": 0.453,
+      "side_min": 0.312,
+      "side_avg": 0.793,
+      "side_max_lr": 0.964,
+      "id": 1,
+      "parent_id": null,
+      "has_cross": true,
+      "bbox": {
+        "x": 232,
+        "y": 514,
+        "w": 192,
+        "h": 197
+      },
+      "aspect_ratio": 0.97,
+      "label": "Image / Banner",
+      "texts": []
+    },
+    {
+      "border_support": 0.82,
+      "side_min": 0.923,
+      "side_avg": 0.956,
+      "side_max_lr": 0.974,
+      "id": 2,
+      "parent_id": null,
+      "has_cross": true,
+      "bbox": {
+        "x": 488,
+        "y": 527,
+        "w": 181,
+        "h": 192
+      },
+      "aspect_ratio": 0.94,
+      "label": "Image / Banner",
+      "texts": []
+    },
+    {
+      "border_support": 0.3,
+      "side_min": 0.859,
+      "side_avg": 0.95,
+      "side_max_lr": 1.0,
+      "id": 4,
+      "parent_id": null,
+      "has_cross": false,
+      "bbox": {
+        "x": 721,
+        "y": 1070,
+        "w": 185,
+        "h": 85
+      },
+      "aspect_ratio": 2.18,
+      "label": "Container / Card",
+      "texts": []
+    }
+  ],
+  "free_texts": [
+    {
+      "text": "NEXT",
+      "raw": "NEXT",
+      "x": 745,
+      "y": 1093,
+      "w": 117,
+      "h": 41,
+      "conf": 0.79
+    }
+  ]
+}

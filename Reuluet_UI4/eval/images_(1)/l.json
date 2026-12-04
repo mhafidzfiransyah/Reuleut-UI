@@ -1,0 +1,118 @@
+{
+  "project": "REULEUT UI",
+  "image_size": {
+    "width": 1000,
+    "height": 499
+  },
+  "total_elements": 5,
+  "elements": [
+    {
+      "border_support": 0.994,
+      "side_min": 0.989,
+      "side_avg": 0.994,
+      "side_max_lr": 0.989,
+      "id": 1,
+      "parent_id": null,
+      "has_cross": false,
+      "bbox": {
+        "x": 10,
+        "y": 8,
+        "w": 981,
+        "h": 93
+      },
+      "aspect_ratio": 10.55,
+      "label": "Header",
+      "texts": [
+        "Logo",
+        "Home",
+        "Product",
+        "Blog"
+      ]
+    },
+    {
+      "border_support": 0.973,
+      "side_min": 0.946,
+      "side_avg": 0.973,
+      "side_max_lr": 1.0,
+      "id": 3,
+      "parent_id": 2,
+      "has_cross": false,
+      "bbox": {
+        "x": 722,
+        "y": 32,
+        "w": 37,
+        "h": 37
+      },
+      "aspect_ratio": 1.0,
+      "label": "Icon / Avatar",
+      "texts": []
+    },
+    {
+      "border_support": 0.957,
+      "side_min": 0.906,
+      "side_avg": 0.959,
+      "side_max_lr": 0.938,
+      "id": 4,
+      "parent_id": 1,
+      "has_cross": false,
+      "bbox": {
+        "x": 569,
+        "y": 35,
+        "w": 132,
+        "h": 32
+      },
+      "aspect_ratio": 4.12,
+      "label": "Button",
+      "texts": [
+        "Signup"
+      ]
+    },
+    {
+      "border_support": 0.983,
+      "side_min": 0.933,
+      "side_avg": 0.983,
+      "side_max_lr": 1.0,
+      "id": 5,
+      "parent_id": 2,
+      "has_cross": false,
+      "bbox": {
+        "x": 786,
+        "y": 37,
+        "w": 166,
+        "h": 30
+      },
+      "aspect_ratio": 5.53,
+      "label": "Input Field",
+      "texts": []
+    },
+    {
+      "border_support": 0.997,
+      "side_min": 0.997,
+      "side_avg": 0.998,
+      "side_max_lr": 0.997,
+      "id": 6,
+      "parent_id": null,
+      "has_cross": true,
+      "bbox": {
+        "x": 20,
+        "y": 124,
+        "w": 961,
+        "h": 302
+      },
+      "aspect_ratio": 3.18,
+      "label": "Image / Banner",
+      "texts": []
+    }
+  ],
+  "free_texts": [
+    {
+      "text": "welcome",
+      "raw": "welcome",
+      "x": 436,
+      "y": 457,
+      "w": 139,
+      "h": 29,
+      "conf": 0.99
+    }
+  ]
+}
